@@ -12,3 +12,8 @@
 /feed/         /    301
 /comments/feed/ /   301
 /wp-content/*  /    302
+/images/blog/*           /  302
+/images/tibia/*          /  302
+/images/adyen-logo.svg   /  302
+/images/revolut-logo.svg /  302
+/images/avatar.png       /  302
