@@ -1,9 +1,14 @@
-# Old paths → home (content hidden for now)
-/register/    /    301
-/blog/*       /    301
-/feed/        /    301
-/comments/feed/ /  301
-# Old WordPress upload paths
-/wp-content/* /images/:splat 301
-# Renamed pages
-/case-studies /projects 301
+/projects      /    302
+/projects/     /    302
+/resume        /    302
+/resume/       /    302
+/open-source   /    302
+/open-source/  /    302
+/articles      /    302
+/articles/*    /    302
+/case-studies  /    302
+/register/     /    301
+/blog/*        /    301
+/feed/         /    301
+/comments/feed/ /   301
+/wp-content/*  /    302
